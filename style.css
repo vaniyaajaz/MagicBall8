@@ -1,0 +1,406 @@
+.knewave-regular {
+  font-family: "Knewave", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+:root {
+  --THEcolor: #76B0FF;
+  --contrastColor: white;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  overflow-y: clip;
+  overflow-x: clip;
+  background-color: var(--THEcolor);
+  transition: background-color 0.5s ease-in-out;
+}
+
+.hexs {
+  height: 200px;
+  width: 173.2px;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  flex-shrink: 0;
+  position: absolute;
+  display: none;
+  background-color: white;
+  border: 0;
+  z-index: 1;
+}
+
+.hexs::after {
+  content: '';
+  position: absolute;
+  inset: 0.2px;
+  background: linear-gradient(90deg, rgb(0% 0% 0%) 0%, rgb(0.011% 0.011% 0.011%) 6.25%, rgb(0.09% 0.09% 0.09%) 12.5%, rgb(0.302% 0.302% 0.302%) 18.75%, rgb(0.717% 0.717% 0.717%) 25%, rgb(1.4% 1.4% 1.4%) 31.25%, rgb(2.42% 2.42% 2.42%) 37.5%, rgb(3.842% 3.842% 3.842%) 43.75%, rgb(5.735% 5.735% 5.735%) 50%, rgb(8.166% 8.166% 8.166%) 56.25%, rgb(11.202% 11.202% 11.202%) 62.5%, rgb(14.91% 14.91% 14.91%) 68.75%, rgb(19.357% 19.357% 19.357%) 75%, rgb(24.61% 24.61% 24.61%) 81.25%, rgb(30.738% 30.738% 30.738%) 87.5%, rgb(37.806% 37.806% 37.806%) 93.75%, rgb(45.882% 45.882% 45.882%) 100% );
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  z-index: 1;
+}
+
+
+#hex1 {
+  display: block;
+  transform: rotate(300deg);
+  top: 100px;
+  left: 350px;
+}
+
+#hex2 {
+  display: block !important;
+  transform: rotate(0deg);
+  top: 250px;
+  left: 436.5px;
+}
+
+#hex3 {
+  display: block !important;
+transform: rotate(60deg);
+  top: 400px;
+  left: 350px
+}
+#hex4 {
+  display: block !important;
+transform: rotate(120deg);
+  top: 400px;
+  left: 176.8px;
+}
+
+#hex5 {
+  display: block !important;
+transform: rotate(180deg);
+  top: 250px;
+  left: 90.1px;
+}
+#hex6 {
+  display: block !important;
+transform: rotate(240deg);
+  top: 100px;
+  left: 176.8px;
+}
+
+.tris {
+  width: 173.2px;
+  height: 50px;
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  flex-shrink: 0;
+  position: absolute;
+  display: none;
+}
+
+.tris::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0.5px;
+  background-color: white;
+}
+
+
+#tri7 {
+  display: block !important;
+  background: linear-gradient(180deg, rgb(12.157% 12.157% 12.157%) 0%, rgb(12.372% 12.372% 12.372%) 6.25%, rgb(13.008% 13.008% 13.008%) 12.5%, rgb(14.04% 14.04% 14.04%) 18.75%, rgb(15.43% 15.43% 15.43%) 25%, rgb(17.124% 17.124% 17.124%) 31.25%, rgb(19.056% 19.056% 19.056%) 37.5%, rgb(21.153% 21.153% 21.153%) 43.75%, rgb(23.333% 23.333% 23.333%) 50%, rgb(25.514% 25.514% 25.514%) 56.25%, rgb(27.61% 27.61% 27.61%) 62.5%, rgb(29.543% 29.543% 29.543%) 68.75%, rgb(31.236% 31.236% 31.236%) 75%, rgb(32.626% 32.626% 32.626%) 81.25%, rgb(33.659% 33.659% 33.659%) 87.5%, rgb(34.295% 34.295% 34.295%) 93.75%, rgb(34.51% 34.51% 34.51%) 100% );
+  transform: rotate(0deg);
+  top: 550px;
+  left: 263.5px;
+}
+
+
+#tri8 {
+  display: block !important;
+  background: linear-gradient(180deg, rgb(12.157% 12.157% 12.157%) 0%, rgb(12.372% 12.372% 12.372%) 6.25%, rgb(13.008% 13.008% 13.008%) 12.5%, rgb(14.04% 14.04% 14.04%) 18.75%, rgb(15.43% 15.43% 15.43%) 25%, rgb(17.124% 17.124% 17.124%) 31.25%, rgb(19.056% 19.056% 19.056%) 37.5%, rgb(21.153% 21.153% 21.153%) 43.75%, rgb(23.333% 23.333% 23.333%) 50%, rgb(25.514% 25.514% 25.514%) 56.25%, rgb(27.61% 27.61% 27.61%) 62.5%, rgb(29.543% 29.543% 29.543%) 68.75%, rgb(31.236% 31.236% 31.236%) 75%, rgb(32.626% 32.626% 32.626%) 81.25%, rgb(33.659% 33.659% 33.659%) 87.5%, rgb(34.295% 34.295% 34.295%) 93.75%, rgb(34.51% 34.51% 34.51%) 100% );
+  transform: rotate(180deg);
+  top: 100px;
+  left: 263.5px;
+}
+
+#tri9 {
+  display: block !important;
+  background: linear-gradient(180deg, rgb(12.157% 12.157% 12.157%) 0%, rgb(12.372% 12.372% 12.372%) 6.25%, rgb(13.008% 13.008% 13.008%) 12.5%, rgb(14.04% 14.04% 14.04%) 18.75%, rgb(15.43% 15.43% 15.43%) 25%, rgb(17.124% 17.124% 17.124%) 31.25%, rgb(19.056% 19.056% 19.056%) 37.5%, rgb(21.153% 21.153% 21.153%) 43.75%, rgb(23.333% 23.333% 23.333%) 50%, rgb(25.514% 25.514% 25.514%) 56.25%, rgb(27.61% 27.61% 27.61%) 62.5%, rgb(29.543% 29.543% 29.543%) 68.75%, rgb(31.236% 31.236% 31.236%) 75%, rgb(32.626% 32.626% 32.626%) 81.25%, rgb(33.659% 33.659% 33.659%) 87.5%, rgb(34.295% 34.295% 34.295%) 93.75%, rgb(34.51% 34.51% 34.51%) 100% );
+  transform: rotate(60deg);
+  top: 437.5px;
+  left: 68.5px;
+}
+
+#tri10 {
+  display: block !important;
+  background:linear-gradient(180deg, rgb(12.157% 12.157% 12.157%) 0%, rgb(12.372% 12.372% 12.372%) 6.25%, rgb(13.008% 13.008% 13.008%) 12.5%, rgb(14.04% 14.04% 14.04%) 18.75%, rgb(15.43% 15.43% 15.43%) 25%, rgb(17.124% 17.124% 17.124%) 31.25%, rgb(19.056% 19.056% 19.056%) 37.5%, rgb(21.153% 21.153% 21.153%) 43.75%, rgb(23.333% 23.333% 23.333%) 50%, rgb(25.514% 25.514% 25.514%) 56.25%, rgb(27.61% 27.61% 27.61%) 62.5%, rgb(29.543% 29.543% 29.543%) 68.75%, rgb(31.236% 31.236% 31.236%) 75%, rgb(32.626% 32.626% 32.626%) 81.25%, rgb(33.659% 33.659% 33.659%) 87.5%, rgb(34.295% 34.295% 34.295%) 93.75%, rgb(34.51% 34.51% 34.51%) 100% );
+  transform: rotate(120deg);
+  top: 212.5px;
+  left: 68.5px;
+}
+
+#tri11 {
+  display: block !important;
+  background: linear-gradient(180deg, rgb(12.157% 12.157% 12.157%) 0%, rgb(12.372% 12.372% 12.372%) 6.25%, rgb(13.008% 13.008% 13.008%) 12.5%, rgb(14.04% 14.04% 14.04%) 18.75%, rgb(15.43% 15.43% 15.43%) 25%, rgb(17.124% 17.124% 17.124%) 31.25%, rgb(19.056% 19.056% 19.056%) 37.5%, rgb(21.153% 21.153% 21.153%) 43.75%, rgb(23.333% 23.333% 23.333%) 50%, rgb(25.514% 25.514% 25.514%) 56.25%, rgb(27.61% 27.61% 27.61%) 62.5%, rgb(29.543% 29.543% 29.543%) 68.75%, rgb(31.236% 31.236% 31.236%) 75%, rgb(32.626% 32.626% 32.626%) 81.25%, rgb(33.659% 33.659% 33.659%) 87.5%, rgb(34.295% 34.295% 34.295%) 93.75%, rgb(34.51% 34.51% 34.51%) 100% );
+  transform: rotate(240deg);
+  top: 212.5px;
+  left: 458.2px;
+}
+
+#tri12 {
+  display: block !important;
+  background: linear-gradient(180deg, rgb(12.157% 12.157% 12.157%) 0%, rgb(12.372% 12.372% 12.372%) 6.25%, rgb(13.008% 13.008% 13.008%) 12.5%, rgb(14.04% 14.04% 14.04%) 18.75%, rgb(15.43% 15.43% 15.43%) 25%, rgb(17.124% 17.124% 17.124%) 31.25%, rgb(19.056% 19.056% 19.056%) 37.5%, rgb(21.153% 21.153% 21.153%) 43.75%, rgb(23.333% 23.333% 23.333%) 50%, rgb(25.514% 25.514% 25.514%) 56.25%, rgb(27.61% 27.61% 27.61%) 62.5%, rgb(29.543% 29.543% 29.543%) 68.75%, rgb(31.236% 31.236% 31.236%) 75%, rgb(32.626% 32.626% 32.626%) 81.25%, rgb(33.659% 33.659% 33.659%) 87.5%, rgb(34.295% 34.295% 34.295%) 93.75%, rgb(34.51% 34.51% 34.51%) 100% );
+  transform: rotate(300deg);
+  top: 437.2px;
+  left: 458.2px;
+}
+
+#background {
+  display: none;
+  height: 490px;
+  width: 40px;
+  background-color: black;
+  position: absolute;
+  top: 34%;
+  left: 46%;
+  z-index: -100;
+}
+
+#answer {
+  grid-column: 1;
+  grid-row: 1;
+  height: 200px;
+  width: 173.2px;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  z-index: 20;
+  flex-shrink: 0;
+  flex-grow: 0;
+  background-color: white;
+  outline: 0px;
+  border: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#answer:focus {
+  outline: 0px;
+  border: 0px;
+}
+
+#answer-cover {
+  grid-column: 1;
+  grid-row: 1;
+  height: 200px;
+  width: 173.2px;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  z-index: 21;
+  flex-shrink: 0;
+  flex-grow: 0;
+  outline: 0px;
+  border: 0px;
+  background: linear-gradient(45deg, #76B0FF00, #76B0FF00, #76B0FF00, #76B0FF00, white, #76B0FF00, #76B0FF00
+  );
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+}
+
+#answer-box {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+}
+
+#given-answer {
+  resize: none;
+  font-family: "Knewave", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  margin-top: 45px;
+  background-color: var(--THEcolor);
+  width: 150px;
+  height: 129.9px;
+  clip-path: polygon(50% 100%, 0 0, 100% 0);
+  transform: rotate(0deg);
+  outline: 0px;
+  border: 0px;
+  color: var(--contrastColor);
+  text-align: center;
+  padding-top: 25px;
+  display: flex;
+  align-content: center;
+  font-size: 1rem;
+  white-space: normal;
+  transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+.ball {
+  transform: scale(1.3);
+  position: absolute;
+  transform: translate(-50%, -10%) scale(1.3); 
+  display: flex;
+  height: 700px;
+  width: 700px;
+  align-items: center;
+  justify-content: center;
+  top: 50%;
+  left: 50%;
+}
+
+@keyframes bounceFiveTimes {
+  0%, 100% {
+    transform: translate(-50%, -10%) scale(1.3) translateY(0);
+    animation-timing-function: ease-out;
+  }
+  50% {
+    transform: translate(-50%, -10%) scale(1.3) translateY(-100px);
+    animation-timing-function: ease-in;
+  }
+}
+
+.is-bouncing {
+  animation: bounceFiveTimes 0.6s ease-in-out 5;
+}
+
+h1 {
+  transform: translate( -50%, -50%);
+  position: absolute;
+  left: 50%;
+  color: var(--contrastColor);
+  font-family: "Knewave", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 5rem;
+  top: 3%;
+  transition: color 0.5s ease-in-out;
+}
+
+h3 {
+  transform: translate( -50%, -50%);
+  position: absolute;
+  left: 50%;
+  top: 9%;
+  color: var(--contrastColor);
+  font-family: "Knewave", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem;
+  transition: color 0.5s ease-in-out;
+}
+
+
+#questioning {
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: 30%;
+  left: 50%;
+  width: max-content;
+  align-items: center;
+  justify-content: center;
+}
+
+p {
+  font-size: 2rem;
+  color: var(--contrastColor);
+  font-family: "Knewave", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  transition: color 0.5s ease-in-out;
+}
+
+#question {
+  width: 550px;
+  height: 70px;
+  font-size: 2rem;
+  padding-left: 20px;
+  padding-right: 20px;
+  color: var(--THEcolor);
+  background-color: var(--contrastColor);
+  outline: 0px;
+  border: 0px;
+  transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+#question:focus {
+  outline: 0px;
+  border: 0px;
+}
+#btns {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: 130%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+#submit-btn {
+  background-color: var(--contrastColor);
+  border: 0px;
+  outline: 0px;
+  height: 75px;
+  width: 120px;
+  font-size: 2rem;
+  font-family: "Knewave", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--THEcolor);
+  transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+#clear-btn {
+  background-color: var(--contrastColor);
+  border: 0px;
+  outline: 0px;
+  height: 75px;
+  width: 120px;
+  font-size: 2rem;
+  font-family: "Knewave", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--THEcolor);
+  transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+
+#answer {
+  position: relative; 
+}
+.whip-overlay {
+  position: absolute;
+  top: 45px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--THEcolor);
+  width: 150px;
+  height: 129.9px;
+  clip-path: polygon(50% 100%, 0 0, 100% 0);
+  color: var(--contrastColor);
+  font-family: "Knewave", system-ui;
+  font-size: 1rem;
+  text-align: center;
+  padding-bottom: 25px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+.whip-out {
+  animation: whipOutEffect 0.25s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+.whip-in {
+  animation: whipInEffect 0.25s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+@keyframes whipOutEffect {
+  0% { transform: translateX(-50%) scaleX(1); filter: blur(0); opacity: 1; }
+  50% { filter: blur(8px); opacity: 0.8; }
+  100% { transform: translateX(-200%) scaleX(1.6); filter: blur(15px); opacity: 0; }
+}
+
+@keyframes whipInEffect {
+  0% { transform: translateX(100%) scaleX(1.6); filter: blur(15px); opacity: 0; }
+  50% { filter: blur(8px); opacity: 0.8; }
+  100% { transform: translateX(-50%) scaleX(1); filter: blur(0); opacity: 1; }
+}
