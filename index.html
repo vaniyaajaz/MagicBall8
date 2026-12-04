@@ -2,40 +2,38 @@
 <html>
 
 <head>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Knewave&display=swap" rel="stylesheet">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="style.css">
-  <title>Magic 8 Ball</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Knewave&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <title>Magic 8 Ball</title>
 </head>
 
 <body>
-  <h1>Magic 8 Ball</h1>
-  <h3>Brought to you by Vaniya Ajaz</h3>
-  <div id="questioning">
-    <p>Ask A Question:</p>
-    <input type="text" id="question">
-    <div id="btns">
-    <button type="submit" id="submit-btn">Enter</button>
-    <button type="button" id="clear-btn">Clear</button>
+    <h1>Magic 8 Ball</h1>
+    <h3>Brought to you by Vaniya Ajaz</h3>
+    <div id="questioning">
+        <p>Ask A Question:</p>
+        <input type="text" id="question">
+        <div id="btns">
+            <button type="submit" id="submit-btn">Enter</button>
+            <button type="button" id="clear-btn">Clear</button>
+        </div>
     </div>
-  </div>
-  <div class="ball">
-    <div id="background">
+    <div class="ball">
+        <div id="answer-box">
+            <div id="answer">
+                <textarea id="given-answer" readonly>8</textarea>
+                <span id="whipOverlay" class="whip-overlay"></span>
+            </div>
+            <div id="answer-cover">
+            </div>
+        </div>
     </div>
-    <div id="answer-box">
-      <div id="answer">
-        <textarea id="given-answer" readonly>8</textarea>
-        <span id="whipOverlay" class="whip-overlay"></span>
-      </div>
-      <div id="answer-cover">
-      </div>
-    </div>
-  </div>
-  
-  <script src="script.js"></script>
+
+    <script src="script.js"></script>
 </body>
 
-</html> ,
+</html>
